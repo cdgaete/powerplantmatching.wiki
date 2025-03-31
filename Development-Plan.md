@@ -2,7 +2,7 @@
 
 ## Context
 
-PowerPlantMatching (PPM) is a toolset for cleaning, standardizing, and combining multiple power plant databases. As part of ongoing development, we're expanding PPM with OpenStreetMap (OSM) generator data to enhance coverage and data quality. While initial implementation has been completed ([[details here|current-implementation-details]]), we're now planning the next phase of improvements.
+PowerPlantMatching (PPM) is a toolset for cleaning, standardizing, and combining multiple power plant databases. As part of ongoing development, we're expanding PPM with OpenStreetMap (OSM) generator data to enhance coverage and data quality. While initial implementation has been completed ([[details here|Development-Plan#current-implementation-details]]), we're now planning the next phase of improvements.
 
 This wiki outlines the development plan for addressing current challenges and improving the overall quality of PowerPlantMatching.
 
