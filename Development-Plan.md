@@ -146,7 +146,7 @@ The success of this development will be measured by:
 If you're interested in contributing to this development effort, please:
 
 1. Join the discussion in this fork [[PowerPlantMatching GitHub issues](https://github.com/cdgaete/powerplantmatching/issues)](https://github.com/cdgaete/powerplantmatching/issues)
-2. Check out the [[pypsa-meets-earth Discord server](https://discord.com/channels/911692131440148490/1062014998613868694)](https://discord.com/channels/911692131440148490/1062014998613868694) for collaboration
+2. Check out the [[pypsa-meets-earth Discord server](https://discord.com/channels/911692131440148490/1062014998613868694)] for collaboration
 3. Review the current code and suggest improvements
 
 We particularly welcome input on the following questions:
